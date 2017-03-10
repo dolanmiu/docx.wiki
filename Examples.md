@@ -115,3 +115,7 @@ doc.createParagraph('This is normal');
 const exporter = new docx.LocalPacker(doc, styles, undefined, numbering);
 exporter.pack('test.docx');
 ```
+
+Running this program results in:
+
+![Sample output](https://cloud.githubusercontent.com/assets/2739312/23797964/a3ca673a-05a2-11e7-9dc5-151c26ef25b7.png)
