@@ -15,4 +15,4 @@
 - [Exporting](https://github.com/dolanmiu/docx/wiki/Exporting)
 	- [Express](https://github.com/dolanmiu/docx/wiki/Exporting#express)
 	- [Standalone .docx file](#)
-- [Examples](#)
+- [Examples](https://github.com/dolanmiu/docx/wiki/Examples)
