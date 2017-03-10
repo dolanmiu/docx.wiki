@@ -29,4 +29,3 @@
 	- [Express](https://github.com/dolanmiu/docx/wiki/Exporting#express)
 	- [Standalone .docx file](#)
 - [Examples](#)
-- [License](#)
