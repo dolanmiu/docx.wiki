@@ -47,7 +47,6 @@ Here is a complete example:
 
 ```js
 const docx = require('docx');
-const { LocalPacker } = require('docx/build/export/packer/local.js');
 
 const styles = new docx.Styles();
 styles.createParagraphStyle('Heading1', 'Heading 1')
@@ -87,11 +86,7 @@ styles.createParagraphStyle('ListParagraph', 'List Paragraph')
 
 const numbering = new docx.Numbering();
 const numberedAbstract = numbering.createAbstractNumbering();
-
 numberedAbstract.createLevel(0, "lowerLetter", "%1)", "left");
-
-const letterNumbering = numbering.createConcreteNumbering(numberedAbstract);
-
 
 const doc = new docx.Document({
     creator: 'Clippy',
@@ -99,18 +94,24 @@ const doc = new docx.Document({
     description: 'A brief example of using docx',
 });
 
-doc.addParagraph(new docx.Paragraph('Test heading1, bold and italicized').heading1());
-doc.addParagraph(new docx.Paragraph('Some simple content'));
-doc.addParagraph(new docx.Paragraph('Test heading2 with double red underline').heading2());
-doc.addParagraph(new docx.Paragraph('Option 1').setNumbering(letterNumbering, 0));
-doc.addParagraph(new docx.Paragraph('Option 2').setNumbering(letterNumbering, 0));
-doc.addParagraph(new docx.Paragraph('Option 3').setNumbering(letterNumbering, 0));
-doc.addParagraph(new docx.Paragraph().addText(new docx.TextRun('Some monospaced content').font('Monospace')));
-doc.addParagraph(new docx.Paragraph('An aside, in light gray italics and indented').style('aside'));
-doc.addParagraph(new docx.Paragraph('This is normal, but well-spaced text').style('wellSpaced'));
-doc.addParagraph(new docx.Paragraph('This is normal'));
+doc.createParagraph('Test heading1, bold and italicized').heading1();
+doc.createParagraph('Some simple content');
+doc.createParagraph('Test heading2 with double red underline').heading2();
+
+const letterNumbering = numbering.createConcreteNumbering(numberedAbstract);
+['Option1', 'Option 2', 'Option 3'].forEach((opt) =>
+    doc.createParagraph(opt).setNumbering(letterNumbering, 0)
+);
+
+doc.createParagraph()
+    .createTextRun('Some monospaced content')
+    .font('Monospace');
+
+doc.createParagraph('An aside, in light gray italics and indented').style('aside');
+doc.createParagraph('This is normal, but well-spaced text').style('wellSpaced');
+doc.createParagraph('This is normal');
 
 
-const exporter = new LocalPacker(doc, styles, undefined, numbering);
+const exporter = new docx.LocalPacker(doc, styles, undefined, numbering);
 exporter.pack('test.docx');
 ```
