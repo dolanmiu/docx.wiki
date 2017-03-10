@@ -25,7 +25,7 @@
 		- [Right Tab Stop](#)
 		- [Max Right Tab Stop](#)
 		- [Example](#)
-- [Exporting](#)
+- [Exporting](https://github.com/dolanmiu/docx/wiki/Exporting)
 	- [Express](#)
 	- [Standalone .docx file](#)
 - [Examples](#)
