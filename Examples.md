@@ -1,6 +1,10 @@
 ## In practice
 I used this library in my personal portfolio/CV website. Click generate CV for a demonstration. [http://www.dolan.bio](http://www.dolan.bio)
 
+## Demo
+
+`npm run demo` will run the Demo app, which creates a file called "My Document.docx" in the root of the project
+
 ## General
 
 ### Simple paragraph
