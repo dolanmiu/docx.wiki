@@ -11,6 +11,24 @@ const name = new TextRun("Name:")
     .allCaps();
 ```
 
+## Available methods
+* For run formatting:
+    - `.bold()`, `.italic()`, `.smallCaps()`, `.allCaps()`, `.strike()`, `.doubleStrike()`, `.subScript()`, `.superScript()`: Set the formatting property to true
+    - `.underline(style="single", color=null)`: Set the underline style and color
+    - `.font(name)`: Set the run's font
+    - `.style(name)`: Apply a named run style
+* For paragraph formatting:
+    - `.heading1()`, `.heading2()`, `.heading3()`, `.heading4()`, `.heading5()`, `.title()`: apply the appropriate style to the paragraph
+    - `.left()`, `.center()`, `.right()`, `.justified()`: set the paragraph's alignment
+    - `.thematicBreak()`, `.pageBreak()`: Insert a thick rule or a page break beneath the paragraph 
+    - `.leftTabStop(position)`: Add a left tab stop (measured in TWIPs from the left)
+    - `.maxRightTabStop()`: Add a right tab stop at the far right
+    - `.bullet()`: Use the default bullet style
+    - `.setNumbering(numbering, indentLevel)`: Use a custom numbering format for the paragraph
+    - `.style(name)`: Apply a named paragraph style
+    - `.indent(start, hanging=0)`: Set the paragraph's indent level (in TWIPs)
+    - `.spacing({before=0, after=0, line=0})`: Set the line and before/after on the paragraph. Before/after is measured in TWIPs, line is measured in 240ths of a line
+
 # Detailed guide
 
 There are 4 items in DOCX that can be styled:
