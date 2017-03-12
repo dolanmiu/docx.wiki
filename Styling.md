@@ -15,6 +15,8 @@ const name = new TextRun("Name:")
 * For run formatting:
     - `.bold()`, `.italic()`, `.smallCaps()`, `.allCaps()`, `.strike()`, `.doubleStrike()`, `.subScript()`, `.superScript()`: Set the formatting property to true
     - `.underline(style="single", color=null)`: Set the underline style and color
+    - `.color(color)`: Set the text color, using 6 hex characters for RRGGBB (no leading `#`)
+    - `.size(halfPts)`: Set the font size, measured in half-points
     - `.font(name)`: Set the run's font
     - `.style(name)`: Apply a named run style
 * For paragraph formatting:
