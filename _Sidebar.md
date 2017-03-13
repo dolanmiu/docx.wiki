@@ -9,7 +9,7 @@
 		- [Typographical Emphasis](#)
 		- [Break](#)
 		- [Chaining](#)
-	- [Bullet Points](#)
+	- [Bullet Points](https://github.com/dolanmiu/docx/wiki/Bullet-Points)
 	- [Tab Stops](https://github.com/dolanmiu/docx/wiki/Tab-Stops)
 	- [Styling](https://github.com/dolanmiu/docx/wiki/Styling)
 - [Exporting](https://github.com/dolanmiu/docx/wiki/Exporting)
