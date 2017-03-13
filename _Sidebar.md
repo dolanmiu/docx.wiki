@@ -10,7 +10,7 @@
 		- [Break](#)
 		- [Chaining](#)
 	- [Bullet Points](#)
-	- [Tab Stops](#)
+	- [Tab Stops](https://github.com/dolanmiu/docx/wiki/Tab-Stops)
 	- [Styling](https://github.com/dolanmiu/docx/wiki/Styling)
 - [Exporting](https://github.com/dolanmiu/docx/wiki/Exporting)
 - [Examples](https://github.com/dolanmiu/docx/wiki/Examples)
