@@ -1,6 +1,6 @@
 - [Install](#)
 - [Usage](#)
-	- [Create simple Word Document](#)
+	- [Document](https://github.com/dolanmiu/docx/wiki/Document)
 	- [Paragraph](https://github.com/dolanmiu/docx/wiki/Paragraph)
 	- [Text](https://github.com/dolanmiu/docx/wiki/Text)
 	- [Bullet Points](https://github.com/dolanmiu/docx/wiki/Bullet-Points)
