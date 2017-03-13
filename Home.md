@@ -3,7 +3,7 @@
 ## Table of Contents
 - [Install](#)
 - [Usage](#)
-	- [Create simple Word Document](#)
+	- [Document](https://github.com/dolanmiu/docx/wiki/Document)
 	- [Paragraph](https://github.com/dolanmiu/docx/wiki/Paragraph)
 		- [Styles](#)
 			- [Heading1 - Heading5](#)
