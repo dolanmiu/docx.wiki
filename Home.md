@@ -4,7 +4,7 @@
 - [Install](#)
 - [Usage](#)
 	- [Create simple Word Document](#)
-	- [Create Paragraph](#)
+	- [Paragraph](https://github.com/dolanmiu/docx/wiki/Paragraph)
 		- [Styles](#)
 			- [Heading1 - Heading5](#)
 			- [Title](#)
