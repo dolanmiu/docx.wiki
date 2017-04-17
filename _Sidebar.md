@@ -1,5 +1,5 @@
 - [Install](https://github.com/dolanmiu/docx/wiki/Install)
-- [Usage](#)
+- Usage
 	- [Document](https://github.com/dolanmiu/docx/wiki/Document)
 	- [Paragraph](https://github.com/dolanmiu/docx/wiki/Paragraph)
 	- [Text](https://github.com/dolanmiu/docx/wiki/Text)
