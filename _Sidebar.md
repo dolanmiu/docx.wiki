@@ -1,4 +1,4 @@
-- [Install](#)
+- [Install](https://github.com/dolanmiu/docx/wiki/Install)
 - [Usage](#)
 	- [Document](https://github.com/dolanmiu/docx/wiki/Document)
 	- [Paragraph](https://github.com/dolanmiu/docx/wiki/Paragraph)
