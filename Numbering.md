@@ -1,6 +1,5 @@
 # Bullets and numbering
-
-DOCX is quite flexible in its bullets and numbering system, allowing
+`docx` is quite flexible in its bullets and numbering system, allowing
 the user great freedom in how bullets and numbers are to be styled and
 displayed. E.g., numbers can be shown using Arabic numerals, roman
 numerals, or even ordinal words ("one", "two", "three", ...). The
@@ -72,7 +71,7 @@ create your abstract numbering style, define your levels, and creat
 your concreate numbering style:
 
 ```js
-const numbering = new Numbering();
+const numbering = new docx.Numbering();
 
 const abstractNum = numbering.createAbstractNumbering();
 abstractNum.createLevel(0, "upperRoman", "%1", "start")
