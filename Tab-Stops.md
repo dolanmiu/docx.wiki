@@ -14,7 +14,7 @@ paragraph.leftTabStop(2268);
 
 ### Center Tab Stop
 ```js
-paragraph.centerTabStp(2268);
+paragraph.centerTabStop(2268);
 ```
 2268 is the distance from the left side.
 
