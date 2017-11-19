@@ -7,7 +7,7 @@ var paragraph = new docx.Paragraph(),
 ```js
 var text = new docx.TextRun('Lorem Ipsum Foo Bar');
 var paragraph = new docx.Paragraph();
-paragraph.addText(text);
+paragraph.addRun(text);
 ```
 
 ```js
