@@ -45,6 +45,6 @@ var paragraph = new docx.Paragraph();
 paragraph.maxRightTabStop();
 paragraph.leftTabStop(1000);
 var text = new docx.TextRun("Second tab stop here I come!").tab().tab();
-paragraph.addText(text);
+paragraph.addRun(text);
 ```
 The above shows the use of two tab stops, and how to select/use it.
