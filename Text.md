@@ -2,7 +2,7 @@ Paragraphs need `text run` objects. To create text:
 
 ```js
 var text = new docx.TextRun("My awesome text here for my university dissertation");
-paragraph.addText(text);
+paragraph.addRun(text);
 ```
 
 Text objects have methods inside which changes the way the text is displayed.
