@@ -35,8 +35,8 @@ This will create a tab stop on the very edge of the right hand side. Handy for r
 var paragraph = new docx.Paragraph().maxRightTabStop();
 var leftText = new docx.TextRun("Hey everyone").bold();
 var rightText = new docx.TextRun("11th November 2015").tab();
-paragraph.addText(leftText);
-paragraph.addText(rightText);
+paragraph.addRun(leftText);
+paragraph.addRun(rightText);
 ```
 The example above will create a left aligned text, and a right aligned text on the same line. The laymans approach to this problem would be to either use text boxes or tables. YUK!
 
