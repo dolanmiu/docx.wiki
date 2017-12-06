@@ -20,6 +20,13 @@ var exporter = new docx.LocalPacker(doc);
 exporter.pack('My Document');
 ```
 
+## PDF Exporting
+You can export your word document as a PDF file like so:
+```js
+var exporter = new docx.LocalPacker(doc);
+exporter.packPdf('My Document');
+```
+
 ## Browser based docx exporting
 
 It is on the bucket list. It has been requested by a few, and work is already on it
