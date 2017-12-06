@@ -25,6 +25,10 @@ You can export your word document as a PDF file like so:
 ```js
 var exporter = new docx.LocalPacker(doc);
 exporter.packPdf('My Document');
+
+// Express
+var exporter = new docx.ExpressPacker(doc, res);
+exporter.packPdf('My Document');
 ```
 
 ## Browser based docx exporting
