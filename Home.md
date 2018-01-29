@@ -10,6 +10,7 @@
 		- [Break](https://github.com/dolanmiu/docx/wiki/Text#break)
 		- [Chaining](https://github.com/dolanmiu/docx/wiki/Text#chaining)
 	- [Image](https://github.com/dolanmiu/docx/wiki/Images)
+	- [Headers & Footers](https://github.com/dolanmiu/docx/wiki/Header-and-Footers)
 	- [Bullet Points](https://github.com/dolanmiu/docx/wiki/Bullet-Points)
 	- [Tab Stops](https://github.com/dolanmiu/docx/wiki/Tab-Stops)
 		- [Left Tab Stop](#)
