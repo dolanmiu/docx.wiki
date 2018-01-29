@@ -8,15 +8,16 @@ doc.Footer;
 You can call the same methods as you would with a `File`:
 
 ```ts
-doc.Header.createImage([PATH_TO_YOUR_IMAGE]);
-doc.Footer.createImage([PATH_TO_YOUR_IMAGE]);
+doc.Header.createParagraph("Header text");
+doc.Footer.createParagraph("Footer text");
 ```
 
 Even add images:
 
 ```ts
-doc.Header.createParagraph("Header text");
-doc.Footer.createParagraph("Footer text");
+doc.Header.createImage([PATH_TO_YOUR_IMAGE]);
+doc.Footer.createImage([PATH_TO_YOUR_IMAGE]);
 ```
+
 
 Refer to `demo8.js` for more information
