@@ -4,7 +4,7 @@
 	- [Paragraph](https://github.com/dolanmiu/docx/wiki/Paragraph)
 	- [Text](https://github.com/dolanmiu/docx/wiki/Text)
 	- [Image](https://github.com/dolanmiu/docx/wiki/Images)
-        - [Headers & Footers](https://github.com/dolanmiu/docx/wiki/Header-and-Footers)
+	- [Headers & Footers](https://github.com/dolanmiu/docx/wiki/Header-and-Footers)
 	- [Bullet Points](https://github.com/dolanmiu/docx/wiki/Bullet-Points)
 	- [Tab Stops](https://github.com/dolanmiu/docx/wiki/Tab-Stops)
 	- [Styling](https://github.com/dolanmiu/docx/wiki/Styling)
