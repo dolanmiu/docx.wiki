@@ -8,8 +8,8 @@ doc.Footer;
 You can call the same methods as you would with a `File`:
 
 ```ts
-doc.Header.createImage("./demo/images/pizza.gif");
-doc.Footer.createImage("./demo/images/pizza.gif");
+doc.Header.createImage([PATH_TO_YOUR_IMAGE]);
+doc.Footer.createImage([PATH_TO_YOUR_IMAGE]);
 ```
 
 Even add images:
