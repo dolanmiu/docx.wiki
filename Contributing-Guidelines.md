@@ -1,6 +1,6 @@
 # Writing Code
 
-Include documentation reference(s) at the top of each file
+Include documentation reference(s) at the top of each file:
 
 ```ts
 // http://officeopenxml.com/WPdocument.php
