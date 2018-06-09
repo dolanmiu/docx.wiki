@@ -86,8 +86,10 @@ To move to a new page (insert a page break), simply add `.pageBreak()` on a para
 var paragraph = new docx.Paragraph("Amazing Heading").heading1().pageBreak();
 ```
 
+The above example will create a heading and start a new page immediately afterwards.
+
 #### Page break before:
-This option (available in word) will make sure that the paragraph will start on a new page (if it's not already on a new page).
+This option (available in word) will make sure that the paragraph will start on a new page (if it's not already on a new page). 
 
 ```js
 var paragraph = new docx.Paragraph("Hello World on another page").pageBreakBefore();
@@ -95,7 +97,7 @@ var paragraph = new docx.Paragraph("Hello World on another page").pageBreakBefor
 
 ![Page Break Before in Word](https://user-images.githubusercontent.com/34742290/40176503-df3a8398-59db-11e8-8b9c-d719f13aa8b4.png)
 
-The above example will create a heading and start a new page immediately afterwards.
+Example: https://github.com/dolanmiu/docx/blob/master/demo/demo15.js
 
 ## Page break control
 
