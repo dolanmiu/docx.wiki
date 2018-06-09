@@ -19,6 +19,8 @@
 		- [Max Right Tab Stop](#)
 		- [Example](#)
 	- [Styling](https://github.com/dolanmiu/docx/wiki/Styling)
+		- [Styling with JS](https://github.com/dolanmiu/docx/wiki/Styling-with-JS)
+		- [Styling with XML](https://github.com/dolanmiu/docx/wiki/Styling-with-XML)
 - [Exporting](https://github.com/dolanmiu/docx/wiki/Exporting)
 	- [Express](https://github.com/dolanmiu/docx/wiki/Exporting#express)
 	- [Standalone .docx file](#)
