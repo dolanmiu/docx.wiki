@@ -22,7 +22,7 @@ doc.addParagraph(paragraph);
 
 ### Styles
 
-Styles is a very important part of the look of a word document. At the moment, only headings and title is supported, but soon the rest will be supported along with custom styles!
+To create styles, please refer to the styling Wiki: https://github.com/dolanmiu/docx/wiki/Styling
 
 ![Word 2013 Styles menu](http://content.gcflearnfree.org/topics/233/style_apply_choose.png "Word 2013 Styles menu")
 
