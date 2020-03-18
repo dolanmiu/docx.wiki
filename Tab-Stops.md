@@ -1,4 +1,4 @@
-# Deprecated as of V4
+# Deprecated as of V5 and above
 
 Tab stops are useful, if you are unclear of what they are, [here is a link explaining](https://en.wikipedia.org/wiki/Tab_stop). It enables side by side text which is nicely laid out without the need for tables, or constantly pressing space bar.
 
